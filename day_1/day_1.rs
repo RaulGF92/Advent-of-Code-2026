@@ -56,7 +56,7 @@ pub fn day_one_the_answer_part_two(numbers: &Vec<i16>) -> i32 {
 }
 
 pub fn day_one_the_answer() {
-    let numbers =fs::read_to_string("src/day_1/ids.txt").expect("TODO: panic message");
+    let numbers = fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/day_1/ids.txt")).expect("TODO: panic message");
     let number_vec: Vec<_> = numbers.lines()
         .map(|x| x.parse::<i16>())
         .map(|x| x.unwrap())
